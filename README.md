@@ -4,7 +4,7 @@ A low-power environmental sensing terminal built on an **STM32L476RG** microcont
 
 *Course project, Embedded Real-Time Systems, Nanchang University (2026). Individual work: hardware schematic, firmware and tests.*
 
-![Task architecture](docs/images/task-architecture.png)
+<p align="center"><img src="docs/images/task-architecture.png" alt="Task architecture" width="620" /></p>
 
 ## Highlights
 
