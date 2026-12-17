@@ -58,6 +58,8 @@ Example: `AA 55 10 01 05 AC` sets the period to 5 s, and the terminal answers `A
 
 The full schematic was drawn in KiCad ([`hardware/`](hardware)).
 
+![Complete schematic](docs/images/schematic-overview.png)
+
 | Sensor interface | USB-C, LDO and CH340G |
 |---|---|
 | ![Sensor interface](docs/images/sensor-interface.png) | ![USB, power and UART](docs/images/usb-power-uart.png) |
