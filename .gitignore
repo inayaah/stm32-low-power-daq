@@ -1,0 +1,20 @@
+# Keil build output
+firmware/MDK-ARM/LowPower_DAQ_L476/
+firmware/MDK-ARM/DebugConfig/
+*.uvguix.*
+*.crf
+*.o
+*.d
+*.axf
+*.map
+*.lst
+*.htm
+*.lnp
+*.dep
+# KiCad local files
+*.kicad_prl
+*-backups/
+.history/
+# Host test binary
+test_host
+test_host.exe
