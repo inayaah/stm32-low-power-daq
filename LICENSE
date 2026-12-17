@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This MIT licence covers the original work in this repository: the application
-code in firmware/APP, the host tests in firmware/tests, the CubeMX USER CODE
-sections, the KiCad hardware design in hardware/, and the documentation.
-
-Third-party components keep their own licences:
-- firmware/Drivers (STM32L4 HAL, CMSIS): STMicroelectronics and Arm, see the
-  LICENSE files in those folders.
-- firmware/Middlewares (FreeRTOS kernel): MIT licence, Amazon.com, Inc.
