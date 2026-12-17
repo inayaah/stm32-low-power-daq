@@ -111,6 +111,10 @@ Tools: STM32CubeMX 6.19.0 (FW_L4 V1.18.2), Keil MDK (ARM Compiler 5), FreeRTOS V
 - Assemble the board, run the hardware test procedure and measure the current at J3.
 - Use Stop 2 mode with LPTIM1 as the RTOS tick and LPUART1 for wake-up, to bring the MCU current down to the microampere range.
 
-## Third-party code
+## License
+
+My own code, hardware design and documentation are released under the [MIT License](LICENSE).
+
+### Third-party code
 
 `firmware/Drivers` contains the STM32Cube HAL and CMSIS from STMicroelectronics and Arm. `firmware/Middlewares` contains FreeRTOS. Each keeps its own licence file in its folder.
