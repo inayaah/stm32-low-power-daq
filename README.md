@@ -4,6 +4,8 @@ A low-power environmental sensing terminal built on an **STM32L476RG** microcont
 
 *Course project, Embedded Real-Time Systems, Nanchang University (2026). Individual work: hardware schematic, firmware and tests.*
 
+📄 **[Full design report (PDF, 38 pages)](docs/report.pdf)**: requirements, circuit calculations, software design, protocol, power analysis and test results.
+
 <p align="center"><img src="docs/images/task-architecture.png" alt="Task architecture" width="620" /></p>
 
 ## Highlights
@@ -115,7 +117,9 @@ Tools: STM32CubeMX 6.19.0 (FW_L4 V1.18.2), Keil MDK (ARM Compiler 5), FreeRTOS V
 
 ## License
 
-My own code, hardware design and documentation are released under the [MIT License](LICENSE).
+My own code, hardware design and documentation are released under the [MIT License](LICENSE), **except the design report** (`docs/report.pdf`).
+
+The report is © 2026 Pinky Jannatul Ferdous, all rights reserved. It is shared for reading only and may not be copied, republished or submitted as someone else's work.
 
 ### Third-party code
 
