@@ -2,7 +2,7 @@
 
 A low-power environmental sensing terminal built on an **STM32L476RG** microcontroller and **FreeRTOS**. It measures temperature, humidity, pressure and light, sends the readings to a host PC as CRC-checked binary frames over USB-UART, and lets the host change the sampling period while it runs.
 
-*Course project, Embedded Real-Time Systems, Nanchang University (2026). Individual work: hardware schematic, firmware and tests.*
+*Course project, Embedded Real-Time Systems, Nanchang University (2026), with help from [@Hades-Highness](https://github.com/Hades-Highness) on the hardware schematic and firmware.*
 
 📄 **[Full design report (PDF, 38 pages)](docs/report.pdf)**: requirements, circuit calculations, software design, protocol, power analysis and test results.
 
@@ -114,6 +114,10 @@ Tools: STM32CubeMX 6.19.0 (FW_L4 V1.18.2), Keil MDK (ARM Compiler 5), FreeRTOS V
 
 - Assemble the board, run the hardware test procedure and measure the current at J3.
 - Use Stop 2 mode with LPTIM1 as the RTOS tick and LPUART1 for wake-up, to bring the MCU current down to the microampere range.
+
+## Acknowledgements
+
+Thanks to [Hades-Highness](https://github.com/Hades-Highness) (Moussaoui Mohamed Charif) for his help with the hardware schematic and the firmware.
 
 ## License
 
